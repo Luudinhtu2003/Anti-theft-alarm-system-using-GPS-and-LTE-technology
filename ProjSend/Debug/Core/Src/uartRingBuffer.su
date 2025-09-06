@@ -1,0 +1,8 @@
+../Core/Src/uartRingBuffer.c:38:6:Ringbuf_init	4	static
+../Core/Src/uartRingBuffer.c:53:6:store_char	24	static
+../Core/Src/uartRingBuffer.c:68:5:Uart_peek	16	static
+../Core/Src/uartRingBuffer.c:93:5:Uart_read	24	static
+../Core/Src/uartRingBuffer.c:128:5:IsDataAvailable	16	static
+../Core/Src/uartRingBuffer.c:135:5:Copy_upto	40	static
+../Core/Src/uartRingBuffer.c:169:5:Wait_for	24	static
+../Core/Src/uartRingBuffer.c:199:6:Uart_isr	32	static

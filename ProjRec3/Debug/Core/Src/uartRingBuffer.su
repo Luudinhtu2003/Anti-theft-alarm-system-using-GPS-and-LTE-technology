@@ -1,0 +1,12 @@
+../Core/Src/uartRingBuffer.c:40:8:toRadians	16	static
+../Core/Src/uartRingBuffer.c:43:8:haversine	104	static
+../Core/Src/uartRingBuffer.c:64:6:convert_to_char_string	32	static
+../Core/Src/uartRingBuffer.c:70:6:Ringbuf_init	4	static
+../Core/Src/uartRingBuffer.c:85:6:store_char	24	static
+../Core/Src/uartRingBuffer.c:100:5:Uart_peek	16	static
+../Core/Src/uartRingBuffer.c:125:5:Uart_read	24	static
+../Core/Src/uartRingBuffer.c:160:5:IsDataAvailable	16	static
+../Core/Src/uartRingBuffer.c:167:5:Copy_upto	40	static
+../Core/Src/uartRingBuffer.c:202:5:Wait_for	24	static
+../Core/Src/uartRingBuffer.c:233:6:analyze_string	64	dynamic
+../Core/Src/uartRingBuffer.c:256:6:Uart_isr	32	static
